@@ -8,7 +8,9 @@ A 60-second arcade mini game built for a Cloud9 booth or event. Pilot a cloud gl
 
 Open `index.html` in any modern browser — no build step, no server, no install.
 
-- **Live demo:** _(add GitHub Pages URL after publishing — see Deployment below)_
+- **Live demo:** https://bubu-agent.github.io/cloud9-skyline-rush/
+- **Code:** https://github.com/bubu-agent/cloud9-skyline-rush
+- **Demo video:** `demo-video.mp4` in this repo (1:57, English voice-over) — upload to public YouTube before submitting; link goes on the Devpost form.
 - **Controls:** Arrow keys / W S, mouse drag, or touch drag to steer. `P` pauses, `Enter` starts.
 - **Rules:** 60 seconds, 3 lives. Star = +10, Gem = +50, Storm cloud = −1 life. Collecting stars in a row builds a combo multiplier up to ×8. Best score and a local top-5 board are saved on the device.
 

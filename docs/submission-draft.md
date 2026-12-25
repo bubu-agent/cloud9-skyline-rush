@@ -24,11 +24,11 @@ Built with JetBrains WebStorm, with Junie as a pair-programming reviewer for the
 ## Methodology write-up
 Booth games fail in two ways: they take too long to learn, or they are over in a way nobody can see. Skyline Rush is designed against both. A first-time player scores within 3 seconds (steer into a star). The 60-second round matches a queue's attention span, and the top-5 board turns every round into a challenge for the next person in line. Difficulty scales with elapsed time — spawn rate and scroll speed rise — so the final 15 seconds feel meaningfully harder. Collision hitboxes are deliberately 6 px smaller than the sprites so near-misses feel fair. The whole game is one dependency-free file so event staff can run it anywhere without setup.
 
-## Links (fill in before submitting)
-- Code repository: https://github.com/bubu-agent/cloud9-skyline-rush _(confirm after push)_
-- Working demo: https://bubu-agent.github.io/cloud9-skyline-rush/ _(confirm after Pages enable)_
-- Demo video (YouTube, public, <3 min): _(add after upload — owner step, needs febri's YouTube/Dhamskie channel)_
-- Bonus prize — AI Workflow Story: repo file AI_SHOWCASE.md (link to its GitHub URL after push)
+## Links (confirmed)
+- Code repository: https://github.com/bubu-agent/cloud9-skyline-rush
+- Working demo: https://bubu-agent.github.io/cloud9-skyline-rush/ (verified live, HTTP 200)
+- Demo video (YouTube, public, <3 min): file ready in repo as `demo-video.mp4` (1:57, English TTS narration, real gameplay, final score 3190) — **upload to febri's public YouTube (Dhamskie channel) is an owner step; paste the link here after upload**
+- Bonus prize — AI Workflow Story: https://github.com/bubu-agent/cloud9-skyline-rush/blob/main/AI_SHOWCASE.md
 
 ## Pre-submit checklist
 - [ ] Repo public on GitHub, MIT LICENSE at root, .idea/ committed
